@@ -1,0 +1,80 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "fb8182408837fadf9ff7",
+  "position": {
+    "x": 20,
+    "y": 274,
+    "width": 1230,
+    "height": 238,
+    "z": 7,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimSkill"
+                    }
+                  },
+                  "Property": "Skill"
+                }
+              },
+              "queryRef": "DimSkill.Skill",
+              "nativeQueryRef": "Skill"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "Matching ads"
+                }
+              },
+              "queryRef": "FactAds.Matching ads",
+              "nativeQueryRef": "Matching ads"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "Mention rate"
+                }
+              },
+              "queryRef": "FactAds.Mention rate",
+              "nativeQueryRef": "Mention rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "Extra beyond SQL"
+                }
+              },
+              "queryRef": "FactAds.Extra beyond SQL",
+              "nativeQueryRef": "Extra beyond SQL"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

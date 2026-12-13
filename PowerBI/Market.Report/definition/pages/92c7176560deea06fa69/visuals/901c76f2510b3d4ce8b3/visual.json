@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "901c76f2510b3d4ce8b3",
+  "position": {
+    "x": 640,
+    "y": 156,
+    "width": 300,
+    "height": 108,
+    "z": 7,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "High access"
+                }
+              },
+              "queryRef": "FactAds.High access",
+              "nativeQueryRef": "High access"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

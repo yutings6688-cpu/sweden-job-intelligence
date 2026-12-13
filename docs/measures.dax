@@ -1,0 +1,31 @@
+Ads = COUNTROWS(FactAds)
+
+Employers = DISTINCTCOUNT(FactAds[EmployerID])
+
+Matching ads = COALESCE(DISTINCTCOUNT(BridgeSkills[AdID]),0)
+
+Mention rate = DIVIDE([Matching ads],[Ads])
+
+SQL ads = CALCULATE([Matching ads], DimSkill[Skill]="SQL")
+
+BI ads = CALCULATE([Matching ads], DimSkill[Skill]="Power BI")
+
+Joint ads = VAR ids = CALCULATETABLE(VALUES(BridgeSkills[AdID]),DimSkill[Skill]="SQL") RETURN CALCULATE([BI ads],KEEPFILTERS(ids))
+
+SQL given BI = DIVIDE([Joint ads],[BI ads])
+
+Extra beyond SQL = VAR baseline = CALCULATETABLE(VALUES(BridgeSkills[AdID]),DimSkill[Skill]="SQL") RETURN COALESCE(COUNTROWS(EXCEPT(VALUES(BridgeSkills[AdID]),baseline)),0)
+
+High access = COALESCE(CALCULATE([Ads],KEEPFILTERS(FactAds[Accessibility]="High")),0)
+
+Potential access = COALESCE(CALCULATE([Ads],KEEPFILTERS(FactAds[Accessibility]="Potential")),0)
+
+High share = DIVIDE([High access],[Ads])
+
+Unclear ads = COALESCE(CALCULATE([Ads],KEEPFILTERS(DimLanguage[LanguageGroup] IN {"English ad · unclear","Swedish ad · unclear"})),0)
+
+No skill match = [Ads]-CALCULATE([Matching ads],REMOVEFILTERS(DimSkill))
+
+Summary ads = COALESCE(CALCULATE([Ads],KEEPFILTERS(DimSource[Source]="JobAd Links")),0)
+
+High per employer = AVERAGEX(VALUES(FactAds[EmployerID]),[High share])

@@ -1,0 +1,51 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sweden · Sweden job intelligence</title>
+<style>body{margin:auto;max-width:1180px;padding:4%;background:#eef4f5;color:#17384b;font:15px system-ui}h1{font-size:clamp(24px,4vw,40px);margin:8px 0}small,a{color:#106b68}section,nav{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}article,button,select,input{font:inherit;background:white;color:inherit;border:1px solid #d2e0e5;border-radius:10px;padding:12px;min-width:0}article,button{flex:auto;text-align:left}button,select{cursor:pointer}button.active,button:hover{background:#144763;color:white}b{display:block;font-size:26px;margin-top:8px}main{overflow:auto;background:white;border-radius:12px}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:12px;border-bottom:1px solid #e1eaec}th{background:#16394a;color:white}p{line-height:1.55}input{flex:1;min-width:140px}label{display:grid;gap:4px}select{max-width:230px}nav{align-items:end}
+body{font-family:system-ui,-apple-system,sans-serif;background:#f6f7fa;color:#142942}header{background:#102e48;color:white;border-radius:20px;padding:32px 38px}header small{color:#86e2cf;font-weight:650;letter-spacing:1.6px}header p{max-width:740px;color:#d4e4ee;margin-bottom:0}h1{letter-spacing:-.04em}h2{font-size:21px;margin:32px 0 4px}nav{background:white;padding:16px;border:1px solid #dae2eb;border-radius:16px}label{font-size:12px;font-weight:650;color:#47637a}select{font-size:14px;font-weight:450}button,article{font-size:14px}#stats article{background:#16394a;color:white;border:0}#stats b{color:#85e6ce}#lift{background:#e2f0ec;border-radius:16px;padding:20px 24px}#lift strong{font-size:24px;color:#00665e}#lift select{margin:0 10px 10px 0}main{border:1px solid #dfe6ef}th{white-space:nowrap}td{font-size:14px}tr:nth-child(odd){background:#f1f5f8}#jobs td:nth-child(2){min-width:210px}#jobs td:nth-child(3){min-width:110px}#access button.active{background:#16394a}button:focus-visible,select:focus-visible{outline:3px solid #2687bd} @media(max-width:600px){header{padding:20px}label,select{width:100%;max-width:100%}article,button{flex-basis:40%}}
+</style>
+<header><small>SWEDEN &nbsp; / &nbsp; __DATE__ &nbsp; / &nbsp; PLATSBANKEN + EMPLOYER CAREER SITES</small>
+<h1>Sweden job intelligence</h1><p>Which skills appear together, and where might English be enough? Filter this snapshot by role, location and language evidence.</p></header>
+<nav></nav><section id="roles"></section><section id="stats"></section><h2>Skill strategy</h2>
+<p>Choose a second skill to see how many additional ads mention it without mentioning SQL. This measures keyword coverage, not applicant eligibility.</p>
+<div id="lift"><select aria-label="Skill to add" id="second"></select><div id="gain"></div></div>
+<h2>Skill mentions by role</h2><main id="matrix"></main>
+<h2>English accessibility</h2><section id="access"></section>
+<p>High means English is the only detected requirement or Swedish is optional. Potential means an English ad with unclear requirements. Uncertain covers Swedish ads without clear requirements and client-dependent roles. Check the original before applying.</p>
+<h2>Required languages</h2><section id="lang"></section>
+<p>Requirements use fields and text patterns. AdLanguage describes the posting only. JobAd Links has summaries, so language and skills may be missing. Read the original ad to verify. Skill mentions may be optional. AI & ML includes adjacent roles with AI in the title.</p>
+<h2>Source quality</h2><p id="audit"></p><main id="quality"></main><h2>Job explorer</h2><main id="jobs"></main><p id="pages"></p>
+<script>
+const data=__ROWS__, q=x=>document.querySelector(x), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),keys=['Source','Municipality','Accessibility','LanguageGroup','AdLanguage','Evidence'],icons={'AI & ML':'🧑‍💻','Data science':'👩‍🔬','BI & analysis':'👩‍💼','Data operations':'🧑‍🔧','Data engineering':'👷'}
+let role='',page=0
+q('nav').innerHTML=keys.map(k=>'<label>'+k+'<select id="'+k+'"><option value="">All</option>'+[...new Set(data.map(r=>r[k]))].sort().map(v=>'<option>'+esc(v)+'</option>').join('')+'</select></label>').join('')+'<input placeholder="Title, employer or skill"><button id="reset">Reset</button>'
+const skills=j=>j.Skills==='No match'?[]:j.Skills.split(', ')
+q('#second').innerHTML=[...new Set(data.flatMap(skills))].sort().filter(v=>v!=='SQL').map(v=>'<option>'+esc(v)+'</option>').join('')
+q('#second').value='Power BI'
+q('#second').onchange=draw
+function refresh(){page=0;draw()}
+q('nav').oninput=refresh
+q('#reset').onclick=()=>{role='';q('#second').value='Power BI';q('input').value='';keys.forEach(k=>q('#'+k).value='');refresh()}
+const card=(t,n)=>'<article>'+esc(t)+'<b>'+n+'</b></article>',table=(h,body)=>'<table><tr>'+h.map(s=>'<th>'+s+'</th>').join('')+'</tr>'+body.map(r=>'<tr>'+r.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')+'</table>',sum=(a,k)=>a.reduce((s,j)=>s+j[k],0)
+function draw(){
+let a=data.filter(j=>keys.every(k=>!q('#'+k).value||q('#'+k).value===j[k])&&[j.Title,j.Employer,j.Skills].join(' ').toLowerCase().includes(q('input').value.toLowerCase()))
+q('#roles').innerHTML=Object.entries(icons).map(([k,v])=>'<button class="'+(role===k?'active':'')+'">'+v+' '+esc(k)+'<b>'+a.filter(j=>j.Role===k).length+'</b></button>').join('')
+q('#roles').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{let k=Object.keys(icons)[i];role=k===role?'':k;refresh()})
+let r=a.filter(j=>!role||j.Role===role).sort((a,b)=>b.Posted.localeCompare(a.Posted)),bi=sum(r,'Power BI')
+q('#stats').innerHTML=card('Ads',r.length)+card('Employers',new Set(r.map(j=>j.Employer.toLowerCase())).size)+card('SQL',sum(r,'SQL'))+card('Power BI',bi)+card('SQL among BI ads',bi?(100*sum(r,'Both tools')/bi).toFixed(1)+'%':'—')
+let choice=q('#second').value,baseline=sum(r,'SQL'),extra=r.filter(j=>!j.SQL&&skills(j).includes(choice)).length
+q('#gain').innerHTML='<strong>'+baseline+' + '+extra+' = '+(baseline+extra)+'</strong> of '+r.length+' ads mention SQL or '+esc(choice)+'.'
+const count=(rows,val)=>rows.filter(val).length
+const firms=new Map()
+for(const j of r){let k=j.Employer.toLowerCase();if(!firms.has(k))firms.set(k,[]);firms.get(k).push(j)}
+let high=j=>j.Accessibility==='High', pct=(a,b)=>b?(a*100/b).toFixed(1)+'%':'—'
+q('#audit').textContent='High accessibility by ad: '+pct(count(r,high),r.length)+'. With equal weight per employer: '+pct([...firms.values()].reduce((s,g)=>s+count(g,high)/g.length,0),firms.size)+'.'
+q('#quality').innerHTML=table(['Source','Ads','Unclear','No skill match','Over 90 days old'],[...new Set(r.map(j=>j.Source))].map(k=>{let g=r.filter(j=>j.Source===k);return [esc(k),g.length,count(g,j=>j.LanguageGroup.includes('unclear')),count(g,j=>!skills(j).length),count(g,j=>Date.parse(j.Snapshot)-Date.parse(j.Posted)>90*86400000)]}).sort((a,b)=>b[1]-a[1]))
+let tools=['SQL','Power BI','Python','Both tools']
+q('#matrix').innerHTML=table(['Career','Ads',...tools],Object.keys(icons).filter(k=>r.some(j=>j.Role===k)).map(k=>{let g=r.filter(j=>j.Role===k);return [icons[k]+' '+esc(k),g.length,...tools.map(t=>{let p=100*sum(g,t)/g.length;return (p>=70?'🟢 ':p>=40?'🔵 ':p>=20?'🟠 ':'⚪ ')+p.toFixed(1)+'%'})]}))
+q('#access').innerHTML=['High','Potential','Uncertain','Swedish required'].map((k,i)=>'<button style="border-top:4px solid '+['#138678','#4272b8','#d59933','#b54f69'][i]+'">'+k+'<b>'+r.filter(j=>j.Accessibility===k).length+'</b></button>').join('')
+q('#access').querySelectorAll('button').forEach(b=>b.onclick=()=>{let v=b.firstChild.textContent;q('#Accessibility').value=q('#Accessibility').value===v?'':v;refresh()})
+q('#lang').innerHTML=['Swedish only','English only','Both','English ad · unclear','Swedish ad · unclear'].map(k=>card(k,r.filter(j=>j.LanguageGroup===k).length)).join('')
+q('#access').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.firstChild.textContent===q('#Accessibility').value))
+q('#jobs').innerHTML=table(['Posted','Job','Employer','Municipality','Source','Languages','Accessibility','Ad language','Evidence'],r.slice(page*20,page*20+20).map(j=>[esc(j.Posted),j.URL.startsWith('https://')?'<a target="_blank" rel="noopener noreferrer" href="'+esc(j.URL)+'">'+esc(j.Title)+'</a>':esc(j.Title),esc(j.Employer),esc(j.Municipality),esc(j.Source),esc(j.LanguageGroup),esc(j.Accessibility),esc(j.AdLanguage),esc(j.Evidence)]))
+q('#pages').innerHTML='<button '+(!page?'disabled':'')+' onclick="page--;draw()">Previous</button> '+(r.length?page+1:0)+' / '+Math.max(1,Math.ceil(r.length/20))+' <button '+((page+1)*20>=r.length?'disabled':'')+' onclick="page++;draw()">Next</button>'
+}draw()
+</script>

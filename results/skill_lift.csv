@@ -1,0 +1,66 @@
+Role,Skill,baseline,incremental,union_ads,total,priority
+AI & ML,Python,16,84,100,260,1
+AI & ML,Machine Learning,16,61,77,260,2
+AI & ML,LLM,16,56,72,260,3
+AI & ML,Azure,16,44,60,260,4
+AI & ML,AWS,16,30,46,260,5
+AI & ML,Kubernetes,16,24,40,260,6
+AI & ML,Docker,16,16,32,260,7
+AI & ML,Data Analysis,16,12,28,260,8
+AI & ML,Databricks,16,8,24,260,9
+AI & ML,Excel,16,6,22,260,10
+AI & ML,R,16,6,22,260,10
+AI & ML,Git,16,5,21,260,11
+AI & ML,Airflow,16,3,19,260,12
+AI & ML,Microsoft Fabric,16,3,19,260,12
+AI & ML,Power BI,16,3,19,260,12
+AI & ML,Spark,16,3,19,260,12
+AI & ML,Looker,16,1,17,260,13
+AI & ML,Qlik,16,1,17,260,13
+AI & ML,dbt,16,1,17,260,13
+BI & analysis,Power BI,47,31,78,144,1
+BI & analysis,Excel,47,29,76,144,2
+BI & analysis,Qlik,47,12,59,144,3
+BI & analysis,Data Analysis,47,9,56,144,4
+BI & analysis,Python,47,8,55,144,5
+BI & analysis,R,47,3,50,144,6
+BI & analysis,Azure,47,2,49,144,7
+BI & analysis,Machine Learning,47,2,49,144,7
+BI & analysis,Databricks,47,1,48,144,8
+BI & analysis,ETL,47,1,48,144,8
+BI & analysis,Git,47,1,48,144,8
+BI & analysis,Kubernetes,47,1,48,144,8
+BI & analysis,Microsoft Fabric,47,1,48,144,8
+Data engineering,Python,89,15,104,122,1
+Data engineering,Azure,89,14,103,122,2
+Data engineering,Kubernetes,89,14,103,122,2
+Data engineering,AWS,89,10,99,122,3
+Data engineering,Airflow,89,7,96,122,4
+Data engineering,ETL,89,7,96,122,4
+Data engineering,Git,89,7,96,122,4
+Data engineering,Microsoft Fabric,89,5,94,122,5
+Data engineering,Spark,89,5,94,122,5
+Data engineering,LLM,89,4,93,122,6
+Data engineering,Machine Learning,89,4,93,122,6
+Data engineering,Snowflake,89,4,93,122,6
+Data engineering,Databricks,89,3,92,122,7
+Data engineering,dbt,89,3,92,122,7
+Data engineering,Data Analysis,89,2,91,122,8
+Data engineering,Docker,89,2,91,122,8
+Data engineering,R,89,2,91,122,8
+Data engineering,Excel,89,1,90,122,9
+Data engineering,Power BI,89,1,90,122,9
+Data operations,Excel,6,8,14,25,1
+Data operations,Data Analysis,6,1,7,25,2
+Data operations,Git,6,1,7,25,2
+Data operations,Machine Learning,6,1,7,25,2
+Data science,Python,18,7,25,33,1
+Data science,Machine Learning,18,4,22,33,2
+Data science,Data Analysis,18,3,21,33,3
+Data science,LLM,18,3,21,33,3
+Data science,Airflow,18,2,20,33,4
+Data science,Docker,18,2,20,33,4
+Data science,ETL,18,2,20,33,4
+Data science,Git,18,2,20,33,4
+Data science,Kubernetes,18,2,20,33,4
+Data science,R,18,1,19,33,5

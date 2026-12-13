@@ -1,0 +1,34 @@
+__pycache__/
+*.pyc
+.DS_Store
+raw/
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix
+
+.venv/
+data/raw/
+
+data/probe/
+daily/
+
+# Local research, working copies and machine-specific files
+local-history/
+data/
+*.sqlite
+*.zip
+.env*
+# Private collection workspace and legacy entry points
+/DAILY.md
+/collect_daily.py
+/daily.sql
+/daily_template.html
+/discover_once.py
+/export_once.py
+/more_once.py
+/review.html
+/review.sql
+/review_snapshot.py
+/snapshot_once.py
+/src/
+/notebooks/

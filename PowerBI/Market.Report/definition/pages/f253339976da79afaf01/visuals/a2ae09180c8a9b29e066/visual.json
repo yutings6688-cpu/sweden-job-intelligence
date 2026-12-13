@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "a2ae09180c8a9b29e066",
+  "position": {
+    "x": 20,
+    "y": 12,
+    "width": 610,
+    "height": 134,
+    "z": 1,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimRole"
+                    }
+                  },
+                  "Property": "Role"
+                }
+              },
+              "queryRef": "DimRole.Role",
+              "nativeQueryRef": "Role"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

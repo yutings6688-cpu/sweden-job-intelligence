@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "7f7dca03d1f11f464746",
+  "position": {
+    "x": 640,
+    "y": 156,
+    "width": 300,
+    "height": 108,
+    "z": 5,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "High per employer"
+                }
+              },
+              "queryRef": "FactAds.High per employer",
+              "nativeQueryRef": "High per employer"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

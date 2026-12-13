@@ -1,0 +1,150 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "9126c35a3b6016e1a904",
+  "position": {
+    "x": 20,
+    "y": 274,
+    "width": 1230,
+    "height": 486,
+    "z": 9,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "AdID"
+                }
+              },
+              "queryRef": "FactAds.AdID",
+              "nativeQueryRef": "AdID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "Title"
+                }
+              },
+              "queryRef": "FactAds.Title",
+              "nativeQueryRef": "Title"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimEmployer"
+                    }
+                  },
+                  "Property": "Employer"
+                }
+              },
+              "queryRef": "DimEmployer.Employer",
+              "nativeQueryRef": "Employer"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimLocation"
+                    }
+                  },
+                  "Property": "Municipality"
+                }
+              },
+              "queryRef": "DimLocation.Municipality",
+              "nativeQueryRef": "Municipality"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimLanguage"
+                    }
+                  },
+                  "Property": "LanguageGroup"
+                }
+              },
+              "queryRef": "DimLanguage.LanguageGroup",
+              "nativeQueryRef": "LanguageGroup"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "Evidence"
+                }
+              },
+              "queryRef": "FactAds.Evidence",
+              "nativeQueryRef": "Evidence"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "Accessibility"
+                }
+              },
+              "queryRef": "FactAds.Accessibility",
+              "nativeQueryRef": "Accessibility"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "Posted"
+                }
+              },
+              "queryRef": "FactAds.Posted",
+              "nativeQueryRef": "Posted"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAds"
+                    }
+                  },
+                  "Property": "URL"
+                }
+              },
+              "queryRef": "FactAds.URL",
+              "nativeQueryRef": "URL"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
