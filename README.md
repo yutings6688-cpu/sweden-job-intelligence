@@ -6,7 +6,7 @@
 
 [**Open interactive dashboard**](https://yutings6688-cpu.github.io/sweden-job-intelligence/dashboard.html) · [SQL](analysis.sql) · [Power BI model](PowerBI/Market.pbip) · [DAX](docs/measures.dax) · [Methods](PowerBI.md)
 
-Open the dashboard above without signing in. For offline use, download the repository and open **dashboard.html**. Select **BI & analysis**, then switch the second skill from Power BI to Python. Use the job titles to check the original listings while they remain available.
+Open the dashboard above without signing in. For offline use, download the repository and open **dashboard.html**. Select **BI & analysis**, choose SQL under **My skills**, then select **Add one skill** to compare additional coverage. Use the job titles to check the original listings while they remain available.
 
 ## Recommendations
 
