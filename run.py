@@ -55,6 +55,9 @@ for r in rows:
     for k in names[7:11]:
         r[k]=int(r[k])
 signals=json.loads(Path('job-signals.json').read_text())
+areas=json.loads(Path('metro.json').read_text())
+metro={city:area for area,cities in areas.items() for city in cities}
+assert len(metro)==sum(map(len,areas.values()))==51
 geo=json.loads(Path('sweden.json').read_text())
 assert len(signals)==len(rows) and set(signals)=={r['AdID'] for r in rows}
 for r in rows:
@@ -62,6 +65,7 @@ for r in rows:
     assert set(label['Hints'])<=set(r['Skills'].split(', '))
     assert set(label['Hints'].values())<={'Optional','Required'}
     assert r['Municipality']=='Unknown' or r['Municipality'] in geo['cities']
+    r['Metro']=metro.get(r['Municipality'],'Unknown' if r['Municipality']=='Unknown' else 'Other Sweden')
     r.update(label)
 html=Path('explorer.html').read_text().replace('__GEO__',json.dumps(geo,ensure_ascii=False).replace('<',r'<')).replace('__DATE__',rows[0]['Snapshot']).replace('__ROWS__',json.dumps(rows,ensure_ascii=False).replace('<',r'\u003c'))
 Path('dashboard.html').write_text(html)

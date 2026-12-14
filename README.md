@@ -20,11 +20,11 @@ Open the dashboard above without signing in. For offline use, download the repos
 
 ## Explore the evidence
 
-Select an experience level and open **Explore cities on the map**. Choose a city, select your skills and sort **Job explorer** by highest skill match. Expand a score to inspect matched and missing skills. [Definitions, QA and uncertainty](Methods.md) explain why 350 ads retain an unconfirmed level.
+Choose **Metro Area** to narrow **City**, or switch the map to a metro overview and select a region to explore its municipalities. Choose a city, select your skills and sort **Job explorer** by highest skill match. Expand a score to inspect matched and missing skills. [Definitions, QA and uncertainty](Methods.md) explain why 350 ads retain an unconfirmed level.
 
 ## Power BI portfolio
 
-These screenshots show two pages from the three-page Power BI Service report built on the imported SwedenAds table.
+These screenshots show two pages from the five-page Power BI Service report built on the imported SwedenAds table.
 
 ![Power BI Service market overview](overview.jpg)
 

@@ -1,7 +1,7 @@
 <!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sweden job intelligence</title>
 <style>body{margin:auto;max-width:1180px;padding:4%;background:#eef4f5;color:#17384b;font:15px system-ui}h1{font-size:clamp(24px,4vw,40px);margin:8px 0}small,a{color:#106b68}section,nav{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}article,button,select,input{font:inherit;background:white;color:inherit;border:1px solid #d2e0e5;border-radius:10px;padding:12px;min-width:0}article,button{flex:auto;text-align:left}button,select{cursor:pointer}button.active,button:hover{background:#144763;color:white}b{display:block;font-size:26px;margin-top:8px}main{overflow:auto;background:white;border-radius:12px}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:12px;border-bottom:1px solid #e1eaec}th{background:#16394a;color:white}p{line-height:1.55}input{flex:1;min-width:140px}label{display:grid;gap:4px}select{max-width:230px}nav{align-items:end}
 body{font-family:system-ui,-apple-system,sans-serif;background:#f6f7fa;color:#142942}header{background:#102e48;color:white;border-radius:20px;padding:32px 38px}header small{color:#86e2cf;font-weight:650;letter-spacing:1.6px}header p{max-width:740px;color:#d4e4ee;margin-bottom:0}h1{letter-spacing:-.04em}h2{font-size:21px;margin:32px 0 4px}nav{background:white;padding:16px;border:1px solid #dae2eb;border-radius:16px}label{font-size:12px;font-weight:650;color:#47637a}select{font-size:14px;font-weight:450}button,article{font-size:14px}#stats article{background:#16394a;color:white;border:0}#stats b{color:#85e6ce}main{border:1px solid #dfe6ef}th{white-space:nowrap}td{font-size:14px}tr:nth-child(odd){background:#f1f5f8}#jobs td:nth-child(2){min-width:210px}#jobs td:nth-child(3){min-width:110px}#access button.active{background:#16394a}button:focus-visible,select:focus-visible{outline:3px solid #2687bd} @media(max-width:600px){header{padding:20px}label,select{width:100%;max-width:100%}article,button{flex-basis:40%}}
-nav{display:grid;grid-template-columns:1fr 2.1fr 1.2fr 1fr 1.3fr auto}
+nav{display:grid;grid-template-columns:1.25fr 1fr 1.7fr 1.15fr .95fr 1.15fr auto}
 nav label,nav select,nav input{min-width:0;width:100%;max-width:none;box-sizing:border-box}
 nav select,nav input,#reset{height:44px}
 #skillsPanel{border:1px solid #dfe6ef;background:white;border-radius:16px;padding:20px}
@@ -47,12 +47,13 @@ circle:hover,circle:focus,circle.chosen{stroke:#112d49;stroke-width:2;opacity:1}
 @media(max-width:680px){.mapGrid{grid-template-columns:1fr}svg{height:340px}#cities{max-height:155px}}
 </style>
 <header><small>SWEDEN &nbsp; / &nbsp; __DATE__ &nbsp; / &nbsp; PLATSBANKEN + EMPLOYER CAREER SITES</small>
-<h1>Sweden job intelligence</h1><p>Explore jobs by city, language and the skills you already have.</p></header>
+<h1>Sweden job intelligence</h1><p>Explore jobs by metro area, city, language and the skills you already have.</p></header>
 <nav></nav><section id="roles"></section><section id="stats"></section><h2>Key insights</h2><section id="insights" aria-live="polite"></section>
 <h2>Explore cities on the map</h2><div id="atlas">
-<p>Choose a city to filter the dashboard. Select again to clear. The map compares all cities under your other filters. Circle size shows ad volume. Colour shows the share rated High for English accessibility.</p>
+<label>Map overview<select id="scale"><option>City</option><option>Metro Area</option></select></label>
+<p id="mapHint"></p><p> Circle size shows ad volume. Colour shows the share rated High for English accessibility.</p>
 <div class="mapGrid"><div id="map"></div><div><div id="focus"></div><div id="cities"></div></div></div>
-<p><strong style="color:#9e5914">● Below 25%</strong> · <strong style="color:#4261aa">● 25–49%</strong> · <strong style="color:#087568">● 50% or more</strong> · Approximate locations. Unknown locations appear only in the list.</p></div>
+<p><strong style="color:#9e5914">● Below 25%</strong> · <strong style="color:#4261aa">● 25–49%</strong> · <strong style="color:#087568">● 50% or more</strong> · Approximate locations. Metro circles use the central city. Other Sweden and Unknown have no metro pin.</p></div>
 <h2>My skills</h2>
 <p>Select skills you know. Each ad counts once if it mentions any selected skill. A match doesn’t mean you meet every requirement.</p>
 <div id="skillsPanel">
@@ -71,9 +72,9 @@ circle:hover,circle:focus,circle.chosen{stroke:#112d49;stroke-width:2;opacity:1}
 <h2>Job explorer</h2><p>Match counts your selected skills among all tracked skills in each ad, including optional mentions. Expand a job to review the wording cues. Years are text mentions and may refer to a specific skill.</p>
 <section><label>Sort by<select id="order"><option value="recent">Newest first</option><option value="fit">Highest skill match</option></select></label></section><main id="jobs"></main><p id="pages"></p>
 <script>
-const data=__ROWS__, q=x=>document.querySelector(x), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),keys=['Municipality','Accessibility','Level','Source'],icons={'AI & ML':'🧑‍💻','Data science':'👩‍🔬','BI & analysis':'👩‍💼','Data operations':'🧑‍🔧','Data engineering':'👷'}
+const data=__ROWS__, q=x=>document.querySelector(x), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),keys=['Metro','Municipality','Accessibility','Level','Source'],icons={'AI & ML':'🧑‍💻','Data science':'👩‍🔬','BI & analysis':'👩‍💼','Data operations':'🧑‍🔧','Data engineering':'👷'}
 let role='',page=0
-const labels={Level:"Experience level",Source:'Source',Municipality:'City',Accessibility:'Language Accessibility'}
+const labels={Metro:'Metro Area',Level:"Experience level",Source:'Source',Municipality:'City',Accessibility:'Language Accessibility'}
 const levels={
  High:'High — English only or Swedish optional',
  Potential:'Potential — English ad, requirements unclear',
@@ -142,8 +143,17 @@ function coverage(pool){
  return q('#limit').checked?pool.filter(hit):pool
 }
 function refresh(){page=0;draw()}
-q('nav').oninput=refresh
-q('#reset').onclick=()=>{q('#order').value='recent';role='';selected.clear();expanded=false;q('#size').value='2';q('nav input').value='';keys.forEach(k=>q('#'+k).value='');refresh()}
+function chooseMetro(value){
+ q('#Metro').value=value
+ const cities=[...new Set(data.filter(j=>!value||j.Metro===value).map(j=>j.Municipality))].sort((a,b)=>a.localeCompare(b,'sv'))
+ q('#Municipality').replaceChildren(new Option('All',''),...cities.map(c=>new Option(c,c)))
+}
+q('nav').oninput=e=>{
+ if(e?.target===q('#Metro'))chooseMetro(e.target.value)
+ refresh()
+}
+q('#scale').onchange=()=>{if(q('#scale').value==='Metro Area')chooseMetro('');refresh()}
+q('#reset').onclick=()=>{chooseMetro('');q('#scale').value='City';q('#order').value='recent';role='';selected.clear();expanded=false;q('#size').value='2';q('nav input').value='';keys.forEach(k=>q('#'+k).value='');refresh()}
 const card=(t,n)=>'<article>'+esc(t)+'<b>'+n+'</b></article>',table=(h,body)=>'<table><tr>'+h.map(s=>'<th>'+s+'</th>').join('')+'</tr>'+body.map(r=>'<tr>'+r.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')+'</table>',sum=(a,k)=>a.reduce((s,j)=>s+j[k],0)
 const geo=__GEO__
 q('#order').onchange=refresh
@@ -190,30 +200,42 @@ function insights(a){
  const [key,largest]=employers[0],name=a.find(j=>j.Employer.toLowerCase()===key).Employer
  const top=employers.slice(0,5),total=top.reduce((sum,item)=>sum+item[1],0)
  const junior=a.filter(j=>['Junior','Entry-level','Internship / Graduate'].includes(j.Level)).length
+ const areas=rank(a.map(j=>j.Metro).filter(x=>x.startsWith('Greater ')))
+ const region=q('#Metro').value||q('#Municipality').value&&a[0].Metro
+ const overview=q('#scale').value==='Metro Area'&&!region
+ const areaText=region?region+' · ':areas.length?'Leading metro · '+areas[0][0]+' ('+pct(areas[0][1])+'). ':''
+ const locationTile=overview&&areas.length?
+  tile('Metro opportunities',areas[0][0]+' · '+pct(areas[0][1]),areas[0][1]+' of '+n+' ads are in this metro. '+pct(high(a.filter(j=>j.Metro===areas[0][0])),areas[0][1])+' rate High for English access.'):
+  tile('City opportunities',city?city+' · '+pct(volume):'Location unknown',city?areaText+volume+' of '+n+' ads are here. '+pct(high(a.filter(j=>j.Municipality===city)),volume)+' rate High for English access.'+(volume<10?' Small city sample.':''):'No city is listed for this selection.')
  panel.innerHTML=skillTile+
   tile('Language accessibility',pct(h)+' High',h+' of '+n+' ads indicate English alone or Swedish optional. '+potential+' more are potential matches to verify.')+
-  tile('City opportunities',city?city+' · '+pct(volume):'Location unknown',city?volume+' of '+n+' ads are here. '+pct(high(a.filter(j=>j.Municipality===city)),volume)+' rate High for English access.'+(volume<10?' Small city sample.':''):'No city is listed for this selection.')+
+  locationTile+
   tile('Employer concentration',employers.length>5?'Top 5 · '+pct(total):'Largest · '+pct(largest),(employers.length>5?'Five employers account for '+total+' of '+n+' ads. ':'')+name+' posts '+largest+' ('+pct(largest)+'). '+(n-largest)+' remain outside this employer.')+
   '<aside>'+(n<10?'Small sample. ':'')+'Early career · '+junior+' ads signal junior, entry or training roles. '+a.filter(j=>j.Level==='Unconfirmed').length+' have no clear level.</aside>'
 }
 function atlas(pool,city){
+ const metro=q('#scale').value==='Metro Area'&&!q('#Metro').value&&!city
+ if(!metro)q('#scale').value='City'
+ const field=metro?'Metro':'Municipality'
+ q('#mapHint').textContent=metro?'Choose a metro to explore its cities. Other Sweden includes all known municipalities outside the three SCB metros.':'Select a city to filter the dashboard. Select again to clear. The map compares cities within your selected area. Clear Metro Area and City to return to the overview.'
+ const points=metro?{'Greater Stockholm':geo.cities.Stockholm,'Greater Gothenburg':geo.cities.Göteborg,'Greater Malmö':geo.cities.Malmö}:geo.cities
  const groups=new Map()
  for(const j of pool){
-  if(!groups.has(j.Municipality))groups.set(j.Municipality,[])
-  groups.get(j.Municipality).push(j)
+  if(!groups.has(j[field]))groups.set(j[field],[])
+  groups.get(j[field]).push(j)
  }
  const rows=[...groups].sort((a,b)=>b[1].length-a[1].length)
  const info=i=>{
   if(i<0){q('#focus').textContent='No ads in this selection.';return}
   const [name,a]=rows[i]
-  q('#focus').innerHTML='<strong>'+esc(name)+'</strong> · '+a.length+' ads · '+high(a)+' High ('+(100*high(a)/a.length).toFixed(1)+'%)'+(a.length<10?' · Small sample':'')+'<br>Skills · '+topCounts(a.flatMap(j=>[...tags.get(j)]))+'<br>Employers · '+topCounts(a.map(j=>j.Employer))
+  q('#focus').innerHTML='<strong>'+esc(name)+'</strong> · '+(metro?'':esc(a[0].Metro)+' · ' )+a.length+' ads · '+high(a)+' High ('+(100*high(a)/a.length).toFixed(1)+'%)'+(a.length<10?' · Small sample':'')+'<br>Skills · '+topCounts(a.flatMap(j=>[...tags.get(j)]))+'<br>Employers · '+topCounts(a.map(j=>j.Employer))
  }
  const list=q('#cities'),scroll=list.scrollTop
  list.innerHTML=rows.map(([name,a],i)=>'<button data-i="'+i+'" class="'+(city===name?'active':'')+'">'+esc(name)+'<span>'+a.length+' ads · '+Math.round(100*high(a)/a.length)+'% High</span></button>').join('')
  list.scrollTop=scroll
  q('#map').innerHTML='<svg viewBox="0 0 290 450" aria-label="Sweden job ads"><path fill="#d0dfea" stroke="#98b3ca" d="'+geo.outline+'"/>'+rows.map(([name,a],i)=>{
-  if(!geo.cities[name])return ''
-  const [x,y]=geo.cities[name],f=high(a)/a.length
+  if(!points[name])return ''
+  const [x,y]=points[name],f=high(a)/a.length
   return '<circle role="button" aria-label="'+esc(name)+'" tabindex="0" data-i="'+i+'" class="'+(city===name?'chosen':'')+'" cx="'+x+'" cy="'+y+'" r="'+(3+Math.sqrt(a.length)*.8)+'" fill="'+(f<.25?'#b67021':f<.5?'#4261aa':'#087568')+'"/>'
  }).join('')+'</svg>'
  const current=rows.findIndex(([name])=>name===city)
@@ -223,7 +245,7 @@ function atlas(pool,city){
   const i=+el.dataset.i,name=rows[i][0]
   el.onmouseenter=el.onfocus=()=>info(i)
   el.onmouseleave=el.onblur=restore
-  el.onclick=()=>{q('#Municipality').value=city===name?'':name;refresh()}
+  el.onclick=()=>{if(metro)chooseMetro(name);else q('#Municipality').value=city===name?'':name;refresh()}
   if(el.tagName==='circle')el.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.onclick()}}
  })
 }

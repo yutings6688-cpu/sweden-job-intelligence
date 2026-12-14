@@ -29,3 +29,7 @@ One row represents one retained ad. All counts refer to the 13 December 2026 sna
 **Job match** divides matched tags by all tracked tags in one ad. All tags carry equal weight. A 100% score on one tag says little about broader fit. Missing means absent from your selection. Scores do not estimate hiring probability.
 
 The build uses [frozen signals](job-signals.json). [Extraction code](enrich.py) documents the rules and requires private source text to regenerate them. No independent accuracy benchmark is available. The [map geometry](sweden.json) uses the [Natural Earth 1:50m country boundary](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson). Nearby dots can overlap. Use the list to select individual cities.
+
+## Metropolitan areas
+
+[SCB metropolitan definitions](https://www.scb.se/contentassets/1e02934987424259b730c5e9a82f7e74/storstadsomr_karta_scb.pdf) group 26 municipalities in Greater Stockholm, 13 in Greater Gothenburg and 12 in Greater Malmö. The [lookup](metro.json) assigns one region per municipality. Other Sweden groups known locations outside these three areas. Unknown remains separate. City means municipality. Percentages use ads in the active selection. Regional rates are calculated from ad counts, without averaging municipality percentages.
