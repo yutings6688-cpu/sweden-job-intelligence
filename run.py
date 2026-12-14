@@ -54,6 +54,15 @@ print('Validated all model rows, relationship keys and visual references.')
 for r in rows:
     for k in names[7:11]:
         r[k]=int(r[k])
-html=Path('explorer.html').read_text().replace('__DATE__',rows[0]['Snapshot']).replace('__ROWS__',json.dumps(rows,ensure_ascii=False).replace('<',r'\u003c'))
+signals=json.loads(Path('job-signals.json').read_text())
+geo=json.loads(Path('sweden.json').read_text())
+assert len(signals)==len(rows) and set(signals)=={r['AdID'] for r in rows}
+for r in rows:
+    label=signals[r['AdID']]
+    assert set(label['Hints'])<=set(r['Skills'].split(', '))
+    assert set(label['Hints'].values())<={'Optional','Required'}
+    assert r['Municipality']=='Unknown' or r['Municipality'] in geo['cities']
+    r.update(label)
+html=Path('explorer.html').read_text().replace('__GEO__',json.dumps(geo,ensure_ascii=False).replace('<',r'<')).replace('__DATE__',rows[0]['Snapshot']).replace('__ROWS__',json.dumps(rows,ensure_ascii=False).replace('<',r'\u003c'))
 Path('dashboard.html').write_text(html)
 subprocess.run([sys.executable,'scripts/preview.py'],check=True)

@@ -18,6 +18,36 @@ Open the dashboard above without signing in. For offline use, download the repos
 
 **Stress-test the headline.** One employer contributed 21 of the 142 high-access ads. Removing that employer changes the share from 24.3% to 21.5%. Giving each employer equal weight yields 22.6%. A career adviser should show the range alongside the headline. [Sensitivity analysis](results/sensitivity.csv)
 
+## Explore the evidence
+
+Select an experience level and open **Explore cities on the map**. Choose a city, select your skills and sort **Job explorer** by highest skill match. Expand a score to inspect matched and missing skills. [Definitions, QA and uncertainty](Methods.md) explain why 350 ads retain an unconfirmed level.
+
+## Power BI portfolio
+
+These screenshots show two pages from the three-page Power BI Service report built on the imported SwedenAds table.
+
+![Power BI Service market overview](overview.jpg)
+
+![Power BI Service skill overlap](skills.jpg)
+
+The [Desktop project](PowerBI/Market.pbip) contains five pages, eight tables and seven relationships. See the [model diagram](PowerBI.md#model) and [DAX measures](docs/measures.dax). Data and field bindings were checked programmatically. Windows rendering and DAX execution remain unverified. Interactive city mapping, experience filters and personal matching run in the HTML dashboard.
+
+## Architecture
+
+```mermaid
+flowchart TD
+ A[Platsbanken, JobAd Links and employer sites] --> B[Private collection and deduplication]
+ B --> C[584 public derived records]
+ B --> D[Experience and skill cues]
+ C --> E[SQLite fact, dimensions and skill bridge]
+ C --> F[Power BI Service]
+ E --> G[Power BI Desktop project]
+ E --> H[SQL checks and CSV results]
+ C --> I[Interactive HTML dashboard]
+ D --> I
+ J[Sweden boundary and city locations] --> I
+```
+
 ## Reproduce the analysis
 
 Run `python3 run.py` from the repository root with Python 3.10+ and SQLite 3.25+. No credentials, paid services or downloads are needed. The input is a frozen, derived snapshot. This build does not recollect job ads.

@@ -1,7 +1,7 @@
 <!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sweden job intelligence</title>
 <style>body{margin:auto;max-width:1180px;padding:4%;background:#eef4f5;color:#17384b;font:15px system-ui}h1{font-size:clamp(24px,4vw,40px);margin:8px 0}small,a{color:#106b68}section,nav{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}article,button,select,input{font:inherit;background:white;color:inherit;border:1px solid #d2e0e5;border-radius:10px;padding:12px;min-width:0}article,button{flex:auto;text-align:left}button,select{cursor:pointer}button.active,button:hover{background:#144763;color:white}b{display:block;font-size:26px;margin-top:8px}main{overflow:auto;background:white;border-radius:12px}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:12px;border-bottom:1px solid #e1eaec}th{background:#16394a;color:white}p{line-height:1.55}input{flex:1;min-width:140px}label{display:grid;gap:4px}select{max-width:230px}nav{align-items:end}
 body{font-family:system-ui,-apple-system,sans-serif;background:#f6f7fa;color:#142942}header{background:#102e48;color:white;border-radius:20px;padding:32px 38px}header small{color:#86e2cf;font-weight:650;letter-spacing:1.6px}header p{max-width:740px;color:#d4e4ee;margin-bottom:0}h1{letter-spacing:-.04em}h2{font-size:21px;margin:32px 0 4px}nav{background:white;padding:16px;border:1px solid #dae2eb;border-radius:16px}label{font-size:12px;font-weight:650;color:#47637a}select{font-size:14px;font-weight:450}button,article{font-size:14px}#stats article{background:#16394a;color:white;border:0}#stats b{color:#85e6ce}main{border:1px solid #dfe6ef}th{white-space:nowrap}td{font-size:14px}tr:nth-child(odd){background:#f1f5f8}#jobs td:nth-child(2){min-width:210px}#jobs td:nth-child(3){min-width:110px}#access button.active{background:#16394a}button:focus-visible,select:focus-visible{outline:3px solid #2687bd} @media(max-width:600px){header{padding:20px}label,select{width:100%;max-width:100%}article,button{flex-basis:40%}}
-nav{display:grid;grid-template-columns:1fr 2.4fr 1fr 1.4fr auto}
+nav{display:grid;grid-template-columns:1fr 2.1fr 1.2fr 1fr 1.3fr auto}
 nav label,nav select,nav input{min-width:0;width:100%;max-width:none;box-sizing:border-box}
 nav select,nav input,#reset{height:44px}
 #skillsPanel{border:1px solid #dfe6ef;background:white;border-radius:16px;padding:20px}
@@ -23,10 +23,32 @@ nav select,nav input,#reset{height:44px}
 .rec small,#reach small{font-weight:700;letter-spacing:.04em;font-size:11px}
 @media(max-width:980px){nav{grid-template-columns:1fr 2fr}#details{grid-template-columns:1fr}#reset{grid-column:1/-1;text-align:center}}
 @media(max-width:600px){nav{grid-template-columns:100%}#skillsPanel{padding:12px}.rec{grid-template-columns:1fr 55px 64px}.rec small{font-size:10px}}
+
+#insights article{flex:1 1 235px;line-height:1.55;border-left:4px solid #148477}
+#insights article:nth-child(2){border-left-color:#5574ba}
+#insights article:nth-child(3){border-left-color:#c48930}
+summary{cursor:pointer;color:#106b68;font-weight:650}
+#atlas{padding:16px;border:1px solid #dae2eb;border-radius:16px;background:white}
+.mapGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#map{background:#eef5f9;border-radius:14px;text-align:center}
+svg{max-width:100%;height:430px}
+circle{cursor:pointer;stroke:white;stroke-width:1;opacity:.88}
+circle:hover,circle:focus,circle.chosen{stroke:#112d49;stroke-width:2;opacity:1}
+#cities{max-height:270px;overflow:auto;display:grid;gap:4px}
+#cities button{display:flex;justify-content:space-between;padding:8px}
+#focus{line-height:1.6;min-height:110px}
+#jobs details{margin-top:8px;line-height:1.6}
+#jobs td{vertical-align:top}#jobs small{display:block;margin-top:6px}
+@media(max-width:680px){.mapGrid{grid-template-columns:1fr}svg{height:340px}#cities{max-height:155px}}
 </style>
 <header><small>SWEDEN &nbsp; / &nbsp; __DATE__ &nbsp; / &nbsp; PLATSBANKEN + EMPLOYER CAREER SITES</small>
 <h1>Sweden job intelligence</h1><p>Explore jobs by city, language and the skills you already have.</p></header>
-<nav></nav><section id="roles"></section><section id="stats"></section><h2>My skills</h2>
+<nav></nav><section id="roles"></section><section id="stats"></section><h2>Key insights</h2><section id="insights" aria-live="polite"></section>
+<details id="atlas"><summary>Explore cities on the map</summary>
+<p>Choose a city to filter the dashboard. Select again to clear. The map compares all cities under your other filters. Circle size shows ad volume. Colour shows the share rated High for English accessibility.</p>
+<div class="mapGrid"><div id="map"></div><div><div id="focus"></div><div id="cities"></div></div></div>
+<p><strong style="color:#9e5914">● Below 25%</strong> · <strong style="color:#4261aa">● 25–49%</strong> · <strong style="color:#087568">● 50% or more</strong> · Approximate locations. Unknown locations appear only in the list.</p></details>
+<h2>My skills</h2>
 <p>Select skills you know. Each ad counts once if it mentions any selected skill. A match doesn’t mean you meet every requirement.</p>
 <div id="skillsPanel">
 <div id="choices"></div>
@@ -41,11 +63,12 @@ nav select,nav input,#reset{height:44px}
 <p>High means English is the only detected requirement or Swedish is optional. Potential means an English ad with unclear requirements. Uncertain covers Swedish ads without clear requirements and client-dependent roles. Check the original before applying.</p>
 <h2>Required languages</h2><section id="lang"></section>
 <p>Requirements use fields and text patterns. AdLanguage describes the posting only. JobAd Links has summaries, so language and skills may be missing. Read the original ad to verify. Skill mentions may be optional. AI & ML includes adjacent roles with AI in the title.</p>
-<h2>Job explorer</h2><main id="jobs"></main><p id="pages"></p>
+<h2>Job explorer</h2><p>Match counts your selected skills among all tracked skills in each ad, including optional mentions. Expand a job to review the wording cues. Years are text mentions and may refer to a specific skill.</p>
+<section><label>Sort by<select id="order"><option value="recent">Newest first</option><option value="fit">Highest skill match</option></select></label></section><main id="jobs"></main><p id="pages"></p>
 <script>
-const data=__ROWS__, q=x=>document.querySelector(x), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),keys=['Municipality','Accessibility','Source'],icons={'AI & ML':'🧑‍💻','Data science':'👩‍🔬','BI & analysis':'👩‍💼','Data operations':'🧑‍🔧','Data engineering':'👷'}
+const data=__ROWS__, q=x=>document.querySelector(x), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),keys=['Municipality','Accessibility','Level','Source'],icons={'AI & ML':'🧑‍💻','Data science':'👩‍🔬','BI & analysis':'👩‍💼','Data operations':'🧑‍🔧','Data engineering':'👷'}
 let role='',page=0
-const labels={Source:'Source',Municipality:'City',Accessibility:'Language Accessibility'}
+const labels={Level:"Experience level",Source:'Source',Municipality:'City',Accessibility:'Language Accessibility'}
 const levels={
  High:'High — English only or Swedish optional',
  Potential:'Potential — English ad, requirements unclear',
@@ -115,22 +138,93 @@ function coverage(pool){
 }
 function refresh(){page=0;draw()}
 q('nav').oninput=refresh
-q('#reset').onclick=()=>{role='';selected.clear();expanded=false;q('#size').value='2';q('nav input').value='';keys.forEach(k=>q('#'+k).value='');refresh()}
+q('#reset').onclick=()=>{q('#order').value='recent';role='';selected.clear();expanded=false;q('#size').value='2';q('nav input').value='';keys.forEach(k=>q('#'+k).value='');refresh()}
 const card=(t,n)=>'<article>'+esc(t)+'<b>'+n+'</b></article>',table=(h,body)=>'<table><tr>'+h.map(s=>'<th>'+s+'</th>').join('')+'</tr>'+body.map(r=>'<tr>'+r.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')+'</table>',sum=(a,k)=>a.reduce((s,j)=>s+j[k],0)
+const geo=__GEO__
+q('#order').onchange=refresh
+function score(j){
+ const skills=[...tags.get(j)]
+ return skills.length?skills.filter(s=>selected.has(s)).length/skills.length:-1
+}
+function fit(j){
+ const skills=[...tags.get(j)]
+ if(!skills.length)return 'Unknown<small>No tracked skills</small>'
+ const known=skills.filter(s=>selected.has(s))
+ const title=selected.size?Math.round(score(j)*100)+'% ('+known.length+'/'+skills.length+')':'View skills'
+ return '<details><summary>'+title+'</summary>'+['Required','Optional','Unconfirmed'].map(k=>{
+  const group=skills.filter(s=>(j.Hints[s]||'Unconfirmed')===k)
+  if(!group.length)return ''
+  return '<strong>'+k+(k==='Unconfirmed'?'':' cue')+'</strong>'+group.map(s=>'<div>'+(!selected.size?'':selected.has(s)?'✓ Matched · ':'Missing · ')+esc(s)+'</div>').join('')
+ }).join('')+'</details>'
+}
+function topCounts(list){
+ const counts=new Map()
+ for(const x of list)counts.set(x,(counts.get(x)||0)+1)
+ return [...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'sv')).slice(0,2).map(([x,n])=>esc(x)+' ('+n+')').join(', ')||'None detected'
+}
+const high=a=>a.filter(j=>j.Accessibility==='High').length
+function insights(a){
+ const n=a.length,h=high(a),u=a.filter(j=>j.Level==='Unconfirmed').length
+ const junior=a.filter(j=>['Junior','Entry-level','Internship / Graduate'].includes(j.Level)).length
+ const extra=a.filter(j=>!selected.size||score(j)<=0)
+ q('#insights').innerHTML=n?
+ '<article><strong>English shortlist</strong><br>'+h+' of '+n+' ads rate High. '+a.filter(j=>j.Accessibility==='Potential').length+' more need a language check.'+(n<10?' Small sample.':'')+'</article>'+
+ '<article><strong>Early career</strong><br>'+junior+' ads signal junior, entry or training roles. '+u+' have no clear level.</article>'+
+ '<article><strong>'+(selected.size?'Skills in '+extra.length+' unmatched ads':'Most mentioned skills')+'</strong><br>'+topCounts(extra.flatMap(j=>[...tags.get(j)]))+'</article>':'No ads found. Clear a filter to broaden the search.'
+}
+function atlas(pool,city){
+ const groups=new Map()
+ for(const j of pool){
+  if(!groups.has(j.Municipality))groups.set(j.Municipality,[])
+  groups.get(j.Municipality).push(j)
+ }
+ const rows=[...groups].sort((a,b)=>b[1].length-a[1].length)
+ const info=i=>{
+  if(i<0){q('#focus').textContent='No ads in this selection.';return}
+  const [name,a]=rows[i]
+  q('#focus').innerHTML='<strong>'+esc(name)+'</strong> · '+a.length+' ads · '+high(a)+' High ('+(100*high(a)/a.length).toFixed(1)+'%)'+(a.length<10?' · Small sample':'')+'<br>Skills · '+topCounts(a.flatMap(j=>[...tags.get(j)]))+'<br>Employers · '+topCounts(a.map(j=>j.Employer))
+ }
+ const list=q('#cities'),scroll=list.scrollTop
+ list.innerHTML=rows.map(([name,a],i)=>'<button data-i="'+i+'" class="'+(city===name?'active':'')+'">'+esc(name)+'<span>'+a.length+' ads · '+Math.round(100*high(a)/a.length)+'% High</span></button>').join('')
+ list.scrollTop=scroll
+ q('#map').innerHTML='<svg viewBox="0 0 290 450" aria-label="Sweden job ads"><path fill="#d0dfea" stroke="#98b3ca" d="'+geo.outline+'"/>'+rows.map(([name,a],i)=>{
+  if(!geo.cities[name])return ''
+  const [x,y]=geo.cities[name],f=high(a)/a.length
+  return '<circle role="button" aria-label="'+esc(name)+'" tabindex="0" data-i="'+i+'" class="'+(city===name?'chosen':'')+'" cx="'+x+'" cy="'+y+'" r="'+(3+Math.sqrt(a.length)*.8)+'" fill="'+(f<.25?'#b67021':f<.5?'#4261aa':'#087568')+'"/>'
+ }).join('')+'</svg>'
+ const current=rows.findIndex(([name])=>name===city)
+ const restore=()=>info(current>=0?current:rows.length?0:-1)
+ restore()
+ q('#atlas').querySelectorAll('[data-i]').forEach(el=>{
+  const i=+el.dataset.i,name=rows[i][0]
+  el.onmouseenter=el.onfocus=()=>info(i)
+  el.onmouseleave=el.onblur=restore
+  el.onclick=()=>{q('#Municipality').value=city===name?'':name;refresh()}
+  if(el.tagName==='circle')el.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.onclick()}}
+ })
+}
+
 function draw(){
-let a=data.filter(j=>keys.every(k=>!q('#'+k).value||q('#'+k).value===j[k])&&[j.Title,j.Employer,j.Skills].join(' ').toLowerCase().includes(q('nav input').value.toLowerCase()))
+let pool=data.filter(j=>keys.every(k=>k==="Municipality"||!q('#'+k).value||q('#'+k).value===j[k])&&[j.Title,j.Employer,j.Skills].join(' ').toLowerCase().includes(q('nav input').value.toLowerCase()))
+const city=q('#Municipality').value
+let a=pool.filter(j=>!city||j.Municipality===city)
 const roleRows=q('#limit').checked&&selected.size?a.filter(j=>[...selected].some(s=>tags.get(j).has(s))):a
 q('#roles').innerHTML=Object.entries(icons).map(([k,v])=>'<button class="'+(role===k?'active':'')+'">'+v+' '+esc(k)+'<b>'+roleRows.filter(j=>j.Role===k).length+'</b></button>').join('')
 q('#roles').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{let k=Object.keys(icons)[i];role=k===role?'':k;refresh()})
 let r=coverage(a.filter(j=>!role||j.Role===role)).sort((a,b)=>b.Posted.localeCompare(a.Posted)),bi=sum(r,'Power BI')
 q('#stats').innerHTML=card('Ads',r.length)+card('Employers',new Set(r.map(j=>j.Employer.toLowerCase())).size)+card('SQL',sum(r,'SQL'))+card('Power BI',bi)+card('SQL among BI ads',bi?(100*sum(r,'Both tools')/bi).toFixed(1)+'%':'—')
+insights(r)
+atlas(pool.filter(j=>(!role||j.Role===role)&&(!q('#limit').checked||score(j)>0)),city)
+q('#order').disabled=!selected.size
+if(!selected.size)q('#order').value='recent'
+if(q('#order').value==='fit')r.sort((a,b)=>score(b)-score(a))
 let tools=['SQL','Power BI','Python','Both tools']
 q('#matrix').innerHTML=table(['Career','Ads',...tools],Object.keys(icons).filter(k=>r.some(j=>j.Role===k)).map(k=>{let g=r.filter(j=>j.Role===k);return [icons[k]+' '+esc(k),g.length,...tools.map(t=>{let p=100*sum(g,t)/g.length;return (p>=70?'🟢 ':p>=40?'🔵 ':p>=20?'🟠 ':'⚪ ')+p.toFixed(1)+'%'})]}))
 q('#access').innerHTML=['High','Potential','Uncertain','Swedish required'].map((k,i)=>'<button style="border-top:4px solid '+['#138678','#4272b8','#d59933','#b54f69'][i]+'">'+k+'<b>'+r.filter(j=>j.Accessibility===k).length+'</b></button>').join('')
 q('#access').querySelectorAll('button').forEach(b=>b.onclick=()=>{let v=b.firstChild.textContent;q('#Accessibility').value=q('#Accessibility').value===v?'':v;refresh()})
 q('#lang').innerHTML=['Swedish only','English only','Both','English ad · unclear','Swedish ad · unclear'].map(k=>card(k,r.filter(j=>j.LanguageGroup===k).length)).join('')
 q('#access').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.firstChild.textContent===q('#Accessibility').value))
-q('#jobs').innerHTML=table(['Posted','Job','Employer','Municipality','Source','Languages','Accessibility','Ad language','Evidence'],r.slice(page*20,page*20+20).map(j=>[esc(j.Posted),j.URL.startsWith('https://')?'<a target="_blank" rel="noopener noreferrer" href="'+esc(j.URL)+'">'+esc(j.Title)+'</a>':esc(j.Title),esc(j.Employer),esc(j.Municipality),esc(j.Source),esc(j.LanguageGroup),esc(j.Accessibility),esc(j.AdLanguage),esc(j.Evidence)]))
+q('#jobs').innerHTML=table(['Posted','Job','Employer','City','Experience','Skill match','Language Accessibility','Source'],r.slice(page*20,page*20+20).map(j=>[esc(j.Posted),j.URL.startsWith('https://')?'<a target="_blank" rel="noopener noreferrer" href="'+esc(j.URL)+'">'+esc(j.Title)+'</a>':esc(j.Title),esc(j.Employer),esc(j.Municipality),esc(j.Level)+'<small>'+esc(j.Basis==='Unconfirmed'?'':j.Basis)+(j.Years.length?' · '+j.Years.join(', ')+' yr':'')+'</small>',fit(j),esc(j.Accessibility),esc(j.Source)]))
 q('#pages').innerHTML='<button '+(!page?'disabled':'')+' onclick="page--;draw()">Previous</button> '+(r.length?page+1:0)+' / '+Math.max(1,Math.ceil(r.length/20))+' <button '+((page+1)*20>=r.length?'disabled':'')+' onclick="page++;draw()">Next</button>'
 }draw()
 </script>

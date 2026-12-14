@@ -1,0 +1,3919 @@
+{
+ "AFRY-744000166477529": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "LLM": "Optional"
+  }
+ },
+ "Devoteam-744000162077307": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "GrafanaLabs-6103687004": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "GrafanaLabs-6277264004": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "GrafanaLabs-6285007004": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "HMGroup-744000155767559": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "HMGroup-744000163180080": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "HMGroup-744000163659239": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "HMGroup-744000164800708": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "HMGroup-744000164806979": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "HMGroup-744000165201869": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "InterIKEAGroup-744000163842715": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "InterIKEAGroup-744000166252199": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-03a3bd6e8efb05eb5261fe9569898c05": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-1e9df690956c44a1a2b49a87d2f23a4b": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-348e48f94b34f315d53624582c6bd79b": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-4e51f4d1b35b2180d09c504bda24106b": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-6dfadcf4a628878d38ffff84ac164fb8": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-7d90f6b41bc9dda51e05eac180fed33c": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-8b9ceb525793f35cea3db641c7601468": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-8d9595cb33e4f8982b0349c1d39a3ec4": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-9c0adcfeb540247c106ca3f5321ef16e": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-9dd8832e9a97396d27328aa638282d21": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-a365fbbd804e550cadf5938867a9ff19": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-a5e4b9d6c540d3f8dffcd8e554e0d92f": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-b216b7c82eb5c0e4a5bc9b977a1087a9": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-ce0f42ade27d5effaa1fdd8a1ff8875a": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-d253d686ac2b4c7f907340deb1b4de89": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-d538d2cf30657ecc8285a95bb21f9b78": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-deab9d6a2538d3b4ce0eb653e3a99b81": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-ebea4c62a4dcd637ea7ccdc524b241bf": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-f38fbab2f83616e63a75c0d9c4f1de07": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "JobAd Links-f45f3c27cd5236da9c5682346196460b": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "Legora-8b0ad469-9eb6-45dd-9666-50043399e91d": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "Legora-96db25a4-224c-4228-95f8-eea4fa5e8168": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "Legora-f81a4b5e-7ef3-4946-a147-f6c0645e98ca": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Lovable-03e04a4e-75d6-425f-843d-684ae505fa61": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Lovable-22169279-acc3-4133-96ab-6f525b16fc8e": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Lovable-5757fd07-a192-4986-8cdc-1cded652d49d": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Lovable-69c3e92a-1bff-498b-9cda-a78e267030ad": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Lovable-7ebba78c-4404-4e07-b783-c434a60e749a": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Lovable-a1e49a18-7533-450f-b760-cef337f2f9e3": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Lovable-a719893a-f960-402f-9930-09ba580bb732": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "Lovable-c5bc3891-8482-4276-816e-fe38302b1a3c": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Lovable-cfef6fe1-e0c9-4139-8618-b51bfb1dc683": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Lovable-df79d83b-e366-4998-afdd-694d06183d75": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Neo4j-4721380006": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "Neo4j-4727062006": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "OpenAI-7ad26793-3f0d-4336-91e8-1aaf800cfdae": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31189837": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31205304": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31207318": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31211839": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31224582": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31234633": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31240943": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31247659": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "Databricks": "Optional"
+  }
+ },
+ "SE-31256366": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31274667": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31284834": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31290290": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31291756": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31291853": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31292627": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31292698": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   8
+  ],
+  "Hints": {
+   "Microsoft Fabric": "Optional"
+  }
+ },
+ "SE-31316231": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31343756": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31344966": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31373360": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31375250": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31396231": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Azure": "Optional",
+   "Databricks": "Optional",
+   "Python": "Optional"
+  }
+ },
+ "SE-31424128": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Excel": "Required",
+   "Python": "Required",
+   "SQL": "Required"
+  }
+ },
+ "SE-31428497": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31429441": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31446912": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   4
+  ],
+  "Hints": {}
+ },
+ "SE-31462589": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31481457": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31487768": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31491273": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31499373": {
+  "Level": "Entry-level",
+  "Basis": "Text",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31515410": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31522192": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31522551": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31552681": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31558554": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31567965": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31568108": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31568119": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31578753": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   4,
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31583138": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31583142": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31587974": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31588387": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31590307": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31601329": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   8
+  ],
+  "Hints": {
+   "LLM": "Optional"
+  }
+ },
+ "SE-31605948": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   1
+  ],
+  "Hints": {}
+ },
+ "SE-31611584": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31613430": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31615567": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31623842": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31626673": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31629797": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31629831": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31632068": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31632295": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31633701": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   2,
+   3,
+   5
+  ],
+  "Hints": {
+   "Python": "Optional",
+   "dbt": "Optional"
+  }
+ },
+ "SE-31633956": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31634076": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31634088": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31637257": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31638297": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31651492": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [
+   3,
+   5,
+   8,
+   20
+  ],
+  "Hints": {}
+ },
+ "SE-31657050": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31662191": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31665063": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31665366": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31665402": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31665420": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31665952": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31667316": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31668727": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   5
+  ],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31671626": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31671833": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31675441": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31677157": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31679542": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Machine Learning": "Optional"
+  }
+ },
+ "SE-31679802": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31680635": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31682119": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Airflow": "Optional",
+   "Azure": "Optional",
+   "Spark": "Optional",
+   "dbt": "Optional"
+  }
+ },
+ "SE-31682131": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31682784": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31683666": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {
+   "Azure": "Optional"
+  }
+ },
+ "SE-31684417": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31686942": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31687071": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31688236": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31690258": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31691918": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31695076": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31698574": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   20
+  ],
+  "Hints": {}
+ },
+ "SE-31702271": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31702273": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31702806": {
+  "Level": "Internship / Graduate",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31704631": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31706050": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31706215": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31706232": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Azure": "Optional"
+  }
+ },
+ "SE-31706295": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31707094": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31709283": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31716496": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31719175": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31719534": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31721509": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31722076": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   20
+  ],
+  "Hints": {}
+ },
+ "SE-31723484": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31723861": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31725341": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31725489": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31725887": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Snowflake": "Optional"
+  }
+ },
+ "SE-31725891": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31726051": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31727168": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31727980": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   1
+  ],
+  "Hints": {}
+ },
+ "SE-31729100": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31729644": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31729756": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31729803": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31730080": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31730155": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31731168": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31734643": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31734987": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31736619": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Snowflake": "Optional"
+  }
+ },
+ "SE-31736636": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Snowflake": "Optional"
+  }
+ },
+ "SE-31737089": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31737185": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31737248": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31737318": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31738310": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31738670": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   9
+  ],
+  "Hints": {}
+ },
+ "SE-31739204": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31740564": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [
+   3,
+   5
+  ],
+  "Hints": {
+   "Microsoft Fabric": "Optional",
+   "Spark": "Optional",
+   "dbt": "Optional"
+  }
+ },
+ "SE-31740953": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31741630": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Spark": "Optional"
+  }
+ },
+ "SE-31741979": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31742001": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31742149": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31742572": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31743267": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31744554": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31744653": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31745694": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31745902": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [
+   4
+  ],
+  "Hints": {}
+ },
+ "SE-31746294": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31746491": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31746592": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31746722": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31747029": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [
+   10
+  ],
+  "Hints": {
+   "Databricks": "Optional"
+  }
+ },
+ "SE-31747075": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31747436": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31749430": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31751201": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31751223": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31752946": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {
+   "SQL": "Optional"
+  }
+ },
+ "SE-31753501": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31754032": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Python": "Optional"
+  }
+ },
+ "SE-31754117": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "Git": "Optional",
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31754299": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31754999": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31755223": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31755247": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31755251": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31755257": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31755551": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31755557": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31755595": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31756233": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31756494": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31756627": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31757605": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31758525": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31759786": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31759854": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31760139": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31760551": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {
+   "Python": "Optional"
+  }
+ },
+ "SE-31760579": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {
+   "Python": "Optional"
+  }
+ },
+ "SE-31760990": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Python": "Required"
+  }
+ },
+ "SE-31761334": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31761524": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31761692": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31761697": {
+  "Level": "Junior",
+  "Basis": "Title",
+  "Years": [
+   1
+  ],
+  "Hints": {}
+ },
+ "SE-31763224": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31763650": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31765239": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31765350": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31767376": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31767640": {
+  "Level": "Junior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "AWS": "Optional",
+   "Azure": "Optional",
+   "Docker": "Optional",
+   "Git": "Optional"
+  }
+ },
+ "SE-31767767": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31767836": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Azure": "Optional",
+   "Kubernetes": "Optional"
+  }
+ },
+ "SE-31768339": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31768587": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31768687": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31769205": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Excel": "Optional",
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31769842": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31770787": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Microsoft Fabric": "Optional"
+  }
+ },
+ "SE-31770804": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31771092": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31771251": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [
+   1,
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31771254": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31771348": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31771646": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31771660": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31772215": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31773168": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31773257": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31773322": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31773376": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31773693": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31773799": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31774098": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31774159": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31774217": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31774363": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31774472": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31775487": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31775914": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31775928": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31775934": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31776844": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31777089": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31777660": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31777716": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31777774": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {
+   "Python": "Optional"
+  }
+ },
+ "SE-31777832": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31778755": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31779033": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31779856": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31779920": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31780260": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   1
+  ],
+  "Hints": {}
+ },
+ "SE-31780513": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31780588": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31781768": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31782250": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31782511": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31782548": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31782563": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31782660": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31783352": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31783377": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31783668": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Databricks": "Optional",
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31783904": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31783937": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31784078": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31784192": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31784227": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   2
+  ],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31784256": {
+  "Level": "Junior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "Azure": "Optional",
+   "Microsoft Fabric": "Optional"
+  }
+ },
+ "SE-31784262": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "Microsoft Fabric": "Optional"
+  }
+ },
+ "SE-31784279": {
+  "Level": "Entry-level",
+  "Basis": "Text",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31784517": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31785610": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31785693": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31786864": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31787541": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31787573": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31787963": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31788671": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31789064": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31789074": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31789545": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31790458": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31791933": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31792015": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31792833": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31792850": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31792856": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31793102": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31794180": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31794739": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31794985": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31795836": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "Microsoft Fabric": "Optional",
+   "Power BI": "Required"
+  }
+ },
+ "SE-31795933": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   4
+  ],
+  "Hints": {}
+ },
+ "SE-31797436": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31797443": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31797555": {
+  "Level": "Junior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31798150": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31798593": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31798932": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31799067": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31799155": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [
+   3,
+   9
+  ],
+  "Hints": {}
+ },
+ "SE-31800095": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31800360": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   7
+  ],
+  "Hints": {}
+ },
+ "SE-31801100": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Machine Learning": "Optional"
+  }
+ },
+ "SE-31801301": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31801310": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31802048": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   7
+  ],
+  "Hints": {}
+ },
+ "SE-31802285": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31802869": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Python": "Optional"
+  }
+ },
+ "SE-31803214": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31803423": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31804103": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "SQL": "Optional"
+  }
+ },
+ "SE-31804135": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31804333": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31804511": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31804579": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31804777": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31804975": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31805470": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "AWS": "Optional",
+   "Azure": "Optional",
+   "Machine Learning": "Optional",
+   "SQL": "Required"
+  }
+ },
+ "SE-31805488": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31805495": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31807263": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31808156": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31808161": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31808183": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Python": "Required",
+   "R": "Required"
+  }
+ },
+ "SE-31808189": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31808193": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Python": "Optional"
+  }
+ },
+ "SE-31808197": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31808214": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31808216": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31808291": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Python": "Optional"
+  }
+ },
+ "SE-31808595": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31808864": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31809245": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Databricks": "Optional",
+   "Microsoft Fabric": "Optional",
+   "Spark": "Optional"
+  }
+ },
+ "SE-31809433": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31809457": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31810185": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "LLM": "Required"
+  }
+ },
+ "SE-31810659": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   20
+  ],
+  "Hints": {
+   "Qlik": "Optional"
+  }
+ },
+ "SE-31810736": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Qlik": "Optional"
+  }
+ },
+ "SE-31811038": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31811061": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31811091": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31811116": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31811263": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31811588": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31811685": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31811764": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31811788": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31811876": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31812024": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   3,
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31812234": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31812394": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31812777": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31812946": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31813105": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Excel": "Required",
+   "Qlik": "Optional"
+  }
+ },
+ "SE-31814015": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31814346": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31814551": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31814783": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31814932": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   4
+  ],
+  "Hints": {}
+ },
+ "SE-31815337": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31815396": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31816055": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31816256": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31816484": {
+  "Level": "Junior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31816639": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31816844": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   6
+  ],
+  "Hints": {}
+ },
+ "SE-31817225": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31817273": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   6
+  ],
+  "Hints": {
+   "Azure": "Optional",
+   "Python": "Optional",
+   "SQL": "Optional",
+   "dbt": "Optional"
+  }
+ },
+ "SE-31817605": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31817736": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31817908": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31817984": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31818008": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31818568": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31818591": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31820125": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31820319": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   2
+  ],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31820427": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   1
+  ],
+  "Hints": {}
+ },
+ "SE-31820577": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31820797": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31820974": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31821200": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31821574": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31822169": {
+  "Level": "Junior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31822497": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31822607": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Qlik": "Optional"
+  }
+ },
+ "SE-31822874": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31822906": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31822945": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31823377": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31823439": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31823732": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31823849": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31824117": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31824237": {
+  "Level": "Junior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31824723": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31824813": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31824819": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Git": "Optional",
+   "Qlik": "Optional"
+  }
+ },
+ "SE-31824825": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "Excel": "Required",
+   "Power BI": "Optional"
+  }
+ },
+ "SE-31824842": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31824859": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31825154": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [
+   3,
+   12
+  ],
+  "Hints": {}
+ },
+ "SE-31825161": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [
+   1,
+   2,
+   4,
+   6
+  ],
+  "Hints": {}
+ },
+ "SE-31825206": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31825239": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31825762": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31825871": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31825899": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31825916": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31826219": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31827010": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   6
+  ],
+  "Hints": {}
+ },
+ "SE-31828288": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "AWS": "Required"
+  }
+ },
+ "SE-31828313": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31828814": {
+  "Level": "Senior",
+  "Basis": "Years proxy",
+  "Years": [
+   7
+  ],
+  "Hints": {}
+ },
+ "SE-31829041": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31829328": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31829534": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Microsoft Fabric": "Optional"
+  }
+ },
+ "SE-31829645": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31829660": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31829699": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31829944": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31830001": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31830174": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31830306": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31830721": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   6
+  ],
+  "Hints": {
+   "Azure": "Optional",
+   "Python": "Optional",
+   "SQL": "Optional",
+   "dbt": "Optional"
+  }
+ },
+ "SE-31830923": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31831283": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31831315": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Airflow": "Optional",
+   "Spark": "Optional"
+  }
+ },
+ "SE-31831854": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31831939": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31832271": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31832570": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31832588": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31832657": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31832679": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31832844": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {
+   "Azure": "Optional"
+  }
+ },
+ "SE-31832868": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31832990": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31833259": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31833378": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31833611": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31833623": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31833967": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31833975": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31833992": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31834077": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31834313": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31834337": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31834452": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   2,
+   3,
+   5,
+   8
+  ],
+  "Hints": {}
+ },
+ "SE-31834590": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31834626": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31834966": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31835100": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31835489": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31836219": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31836668": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31836722": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31837142": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   4
+  ],
+  "Hints": {}
+ },
+ "SE-31838387": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31838395": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31838487": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   9
+  ],
+  "Hints": {}
+ },
+ "SE-31838555": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   4
+  ],
+  "Hints": {}
+ },
+ "SE-31838784": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31838793": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31838799": {
+  "Level": "Junior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31839017": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31839178": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional",
+   "Qlik": "Optional"
+  }
+ },
+ "SE-31839193": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31839676": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   4
+  ],
+  "Hints": {}
+ },
+ "SE-31840339": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31840552": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31840637": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31840644": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31840854": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31841391": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31841570": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Python": "Optional"
+  }
+ },
+ "SE-31841572": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31841574": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   10
+  ],
+  "Hints": {}
+ },
+ "SE-31841590": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31841612": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31841620": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31841657": {
+  "Level": "Junior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31841832": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31841931": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31841994": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842127": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842150": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Azure": "Optional"
+  }
+ },
+ "SE-31842207": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31842616": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   4
+  ],
+  "Hints": {}
+ },
+ "SE-31842654": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842674": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842698": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842700": {
+  "Level": "Junior",
+  "Basis": "Title",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "SE-31842708": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842720": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842736": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842772": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842794": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842834": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842854": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842861": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   8
+  ],
+  "Hints": {}
+ },
+ "SE-31842878": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31842896": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843033": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843224": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843272": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843342": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843372": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843397": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [
+   8
+  ],
+  "Hints": {}
+ },
+ "SE-31843494": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843532": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843551": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843580": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843588": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843728": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843794": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843838": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843900": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31843913": {
+  "Level": "Junior",
+  "Basis": "Years proxy",
+  "Years": [
+   2
+  ],
+  "Hints": {}
+ },
+ "SE-31843982": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844022": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844037": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Python": "Optional",
+   "Qlik": "Optional"
+  }
+ },
+ "SE-31844067": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844091": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844110": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844121": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {}
+ },
+ "SE-31844126": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844175": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Python": "Optional"
+  }
+ },
+ "SE-31844217": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844305": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Power BI": "Optional",
+   "Python": "Optional",
+   "SQL": "Optional"
+  }
+ },
+ "SE-31844371": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844474": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844478": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844681": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {
+   "Excel": "Optional"
+  }
+ },
+ "SE-31844882": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844884": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31844907": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31845061": {
+  "Level": "Lead / Manager",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31845228": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31845322": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31845400": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31845476": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "SE-31845488": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "Truecaller-7995843": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   6
+  ],
+  "Hints": {
+   "Looker": "Optional",
+   "Power BI": "Optional",
+   "Tableau": "Optional"
+  }
+ },
+ "Truecaller-8042959": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "Truecaller-8045044": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {}
+ },
+ "Truecaller-8045075": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "Truecaller-8050768": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   5
+  ],
+  "Hints": {
+   "Looker": "Optional",
+   "Power BI": "Optional",
+   "Tableau": "Optional"
+  }
+ },
+ "Truecaller-8377918": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "Truecaller-8417004": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [
+   7
+  ],
+  "Hints": {}
+ },
+ "Vattenfall-744000163971439": {
+  "Level": "Mid-level",
+  "Basis": "Years proxy",
+  "Years": [
+   3
+  ],
+  "Hints": {
+   "Data Analysis": "Optional",
+   "Databricks": "Optional"
+  }
+ },
+ "Vattenfall-744000166645060": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ },
+ "tandem-health-583fef4f-4417-40d9-a87e-e405180f71ce": {
+  "Level": "Unconfirmed",
+  "Basis": "Unconfirmed",
+  "Years": [],
+  "Hints": {}
+ },
+ "tandem-health-f96ed2d8-02b0-416b-b6bc-a0c5b1265530": {
+  "Level": "Senior",
+  "Basis": "Title",
+  "Years": [],
+  "Hints": {}
+ }
+}
