@@ -1,6 +1,6 @@
 # Data model and report guide
 
-Open PowerBI/Market.pbip in Power BI Desktop for Windows with enhanced report format support and refresh the embedded tables. Keep both sibling folders beside the shortcut. The five-page web report uses SwedenAds and a separate skill selector. Pages 4 and 5 include Metro Area and City filters. The portable Desktop build uses the same snapshot with a relational model and five pages. Local checks cover JSON, data and field bindings. Desktop rendering and DAX execution still need a Windows test.
+Open PowerBI/Market.pbip in Power BI Desktop for Windows with enhanced report format support and refresh the embedded tables. Keep both sibling folders beside the shortcut. The five-page web report uses SwedenAds and a separate skill selector. All five online pages share Career, Experience level, Language Accessibility, Metro Area and City filters. The [Service gallery](README.md#power-bi-portfolio) shows the saved report. The online report and the Desktop build have separate layouts and measures. The portable Desktop build uses the same snapshot with a relational model and five pages. Local checks cover JSON, data and field bindings. Desktop rendering and DAX execution still need a Windows test.
 
 ## Model
 
